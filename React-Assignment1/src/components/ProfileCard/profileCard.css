@@ -1,0 +1,29 @@
+:root {
+  --color-dark-gray: #555;
+}
+
+.card {
+  border-radius: 15px;
+  border: 1px solid var(--color-dark-gray);
+  margin: 10px;
+  overflow: hidden;
+  padding: 0;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.title {
+  font-size: 14px;
+  margin: 0;
+}
